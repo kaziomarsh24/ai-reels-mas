@@ -1,8 +1,6 @@
 *.log
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 /.codex
@@ -10,7 +8,6 @@
 /.idea
 /.nova
 /.phpunit.cache
-/.vscode
 /.zed
 /auth.json
 /node_modules
@@ -33,3 +30,4 @@ cookies.txt
 # Ignore AI Models
 python_engine/models/
 full_logs.txt
+config.bat
